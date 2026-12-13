@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.cache/
+build/
+dist/
+runtime/
+work/
+.env
+.env.*
+*.pem
+*.key
+*.log
+*.exe
+*.dll
+*.pak
+*.pdb
+*.zip

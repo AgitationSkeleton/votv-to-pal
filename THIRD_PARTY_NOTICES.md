@@ -1,0 +1,1 @@
+Shared parser/transform code is also maintained at https://github.com/AgitationSkeleton/pal-playermodels-vrm under MIT. UE Viewer/UModel is external and not bundled. Game assets are not included or relicensed.
